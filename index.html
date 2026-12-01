@@ -623,7 +623,7 @@ background:conic-gradient(from 0deg,transparent 0 290deg,rgba(98,230,233,0) 290d
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches, G={C:380,RS:104,RM:258};
 const pol=(a,r)=>{const t=a*Math.PI/180;return[G.C+r*Math.sin(t),G.C-r*Math.cos(t)]};
 const rad=d=>d==null?G.RM:G.RS+(G.RM-G.RS)*Math.min(Math.abs(d),3)/3;
-const cd=R.querySelector('#k1sc-cd'), sw=R.querySelector('.sweep'), asof=R.querySelector('.k1sc-asof');
+const cd=R.querySelector('#k1sc-cd'), sw=R.querySelector('.sweep'), asof=document.querySelector('.k1sc-asof');
 const nodes=[...R.querySelectorAll('.m')];
 function clock(){const now=Date.now(),p=4*3600e3,o=60e3,nx=Math.floor((now-o)/p)*p+o+p,left=nx-now,frac=1-left/p;
   const h=Math.floor(left/3600e3),m=Math.floor(left%3600e3/6e4),s=Math.floor(left%6e4/1e3);
