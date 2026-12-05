@@ -1,12 +1,15 @@
 # Swing Intelligence, powered by K1 | Keyvan Khodakhah
 
-> Swing Intelligence is a rule-based market-structure indicator for TradingView. K1 is the research engine behind it: it follows 29 markets every day and tests every new idea against years of market history.
+> Swing Intelligence is a rule-based market-structure indicator for TradingView, built and tested by Keyvan Khodakhah with K1, his own research engine.
 
 The home page of Keyvan Khodakhah's work: Swing Intelligence (his TradingView indicator and strategy) and K1, the research system behind the analysis on markets.khodakhah.net. Information only: no buy or sell signals and no one else's money.
 
 ## Pages
 
 - [Home](https://khodakhah.net/)
+- [Swing Intelligence indicator: what it draws, how its rules work, how to add it, common questions](https://khodakhah.net/swing-intelligence.html)
+- [K1: the research engine behind Swing Intelligence and its seven tests](https://khodakhah.net/k1.html)
+- [About Keyvan Khodakhah, the author](https://khodakhah.net/about.html)
 - [Swing Intelligence Markets: daily and weekly analysis of gold, silver, Bitcoin and US stocks](https://markets.khodakhah.net/)
 - [Market forecasts](https://markets.khodakhah.net/forecasts.html)
 - [Research reports](https://markets.khodakhah.net/research/)

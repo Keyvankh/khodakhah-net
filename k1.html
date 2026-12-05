@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<title>K1: the research engine behind Swing Intelligence</title>
+<meta name="description" content="K1 is the research engine behind Swing Intelligence. It follows 29 markets every day and puts each new idea through seven tests before anything changes.">
+<link rel="canonical" href="https://khodakhah.net/k1.html">
+<meta name="author" content="Keyvan Khodakhah">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#06222e">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Swing Intelligence">
+<meta property="og:title" content="K1: the research engine behind Swing Intelligence"><meta property="og:description" content="K1 is the research engine behind Swing Intelligence. It follows 29 markets every day and puts each new idea through seven tests before anything changes.">
+<meta property="og:url" content="https://khodakhah.net/k1.html"><meta property="og:image" content="https://khodakhah.net/og-k1-loop-v1.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@kkhodakhah">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://khodakhah.net/k1.html","url":"https://khodakhah.net/k1.html","name":"K1: the research engine behind Swing Intelligence","description":"K1 is the research engine behind Swing Intelligence. It follows 29 markets every day and puts each new idea through seven tests before anything changes.","isPartOf":{"@id":"https://khodakhah.net/#site"},"inLanguage":"en-GB","dateModified":"2026-12-05","author":{"@id":"https://khodakhah.net/#keyvan"}},{"@type":"Person","@id":"https://khodakhah.net/#keyvan","name":"Keyvan Khodakhah","url":"https://khodakhah.net/about.html","jobTitle":"Market researcher and indicator developer","sameAs":["https://www.tradingview.com/u/keyvankho/","https://www.youtube.com/@KeyvanKho","https://www.linkedin.com/in/keyvan-khodakhah-2917a533","https://x.com/kkhodakhah","https://www.instagram.com/keyvan_khodakhah/"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is K1?","acceptedAnswer":{"@type":"Answer","text":"K1 is the research and analysis engine behind Swing Intelligence, built by Keyvan Khodakhah. It gathers the data, runs the rules, keeps the records, does the testing and writes the daily analysis."}},{"@type":"Question","name":"Is K1 a fund or a signal service?","acceptedAnswer":{"@type":"Answer","text":"No. K1 is not a fund or an advice service, it does not manage anyone else's money, and we do not give buy or sell signals."}},{"@type":"Question","name":"How does K1 decide that an idea is good?","acceptedAnswer":{"@type":"Answer","text":"The plan is written before the test runs. A candidate then has to beat the current rules on seven tests: the design period, holdout data it never saw, walk-forward windows, doubled costs, neighbouring settings, a Monte Carlo reshuffle and a bootstrap check that the result is not luck. An idea that passes still changes nothing until Keyvan Khodakhah has seen the full results and approved it."}},{"@type":"Question","name":"Does K1 use AI?","acceptedAnswer":{"@type":"Answer","text":"Yes. K1 is an automated research engine: it uses software and AI models to collect the data and draft the notes, under fixed rules that Keyvan Khodakhah designed. Every figure comes from a named source listed under each analysis."}},{"@type":"Question","name":"Which markets does K1 follow?","acceptedAnswer":{"@type":"Answer","text":"29 markets every day: crypto, gold and silver, US index and sector funds, and leading US stocks."}},{"@type":"Question","name":"Where can I read K1's work?","acceptedAnswer":{"@type":"Answer","text":"On markets.khodakhah.net: morning notes before the London open, afternoon updates, weekly reviews, forecasts and research reports, each with its sources."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://khodakhah.net/"},{"@type":"ListItem","position":2,"name":"K1","item":"https://khodakhah.net/k1.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a research institute's system description: exact, calm, nothing sold.
+   IDEA: the page reads like the opening of a technical paper about a system: a figure, a specification, methods.
+   COLOUR: deep ink and ice from the Swing Intelligence brand, its pink for the one live element; zone colours only in
+   the range figure. TYPE: Space Grotesk for structure (headings, labels, data), Source Serif 4 for the reading text.
+   LAYOUT: ink hero with Figure 1 (the live K1 loop); then a margin-head grid: section titles in a left rail, text in
+   a 66-character column, figures and the specification table across the full width of the text area. */
+:root{color-scheme:light dark;--ink:#06222e;--bg:light-dark(#f4fbfd,#071f29);--paper:light-dark(#ffffff,#0b2d3b);
+--text:light-dark(#0d2731,#e3f3f8);--mute:light-dark(#46616d,#9fbfcb);--line:light-dark(#c6dee6,#1e4a5b);
+--acc:#ff2e7e;--teal:light-dark(#0f8a77,#2ec4a5);--prem:#d64550;--eq:#8a97a3;--disc:#129b86}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.62 "Source Serif 4",Georgia,serif;
+font-optical-sizing:auto;overflow-x:clip}
+h1,h2,h3,.sans,nav,.btn,table th,.spec td,.cap,.xt,.xu,footer{font-family:"Space Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-weight:600;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#06222e;padding:8px 12px;z-index:9}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+header{background:var(--ink);color:#e3f3f8}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-block:18px}
+.lockup{height:40px;width:auto;display:block}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15.5px;font-weight:500}
+nav a{text-decoration:none;color:#cfe7ef;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover{color:#fff;border-bottom-color:var(--acc)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;
+padding-block:clamp(36px,6vw,84px) clamp(44px,6vw,88px)}
+.hero h1{font-size:clamp(38px,4.3vw,60px);color:#fff}
+.lede{font-size:clamp(19px,1.6vw,22px);line-height:1.55;color:#d7ecf3;margin:22px 0 0;max-width:34em}
+.hours{margin:22px 0 0;font:500 16px/1.4 "Space Grotesk",system-ui,sans-serif;color:#9fbfcb}
+.hours b{color:#fff;font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;font-size:15.5px;text-decoration:none}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#e3206c}
+.btn.s{border:1.5px solid #3d6c7e;color:#e3f3f8}.btn.s:hover{border-color:#9fbfcb}
+.fig1 figure.k1live{margin:0;max-width:none}
+.cap{font-size:13.5px;line-height:1.5;color:var(--mute);margin:12px 0 0}
+header .cap{color:#8fb1bd}.cap b{font-weight:600;color:var(--text)}header .cap b{color:#e3f3f8}
+.notice{background:#0b2d3b;color:#d7ecf3;border-top:1px solid #1e4a5b}
+.notice p{margin:0;padding-block:16px;font:500 15.5px/1.5 "Space Grotesk",system-ui,sans-serif}
+.notice a{color:#fff}
+section.sec{border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:clamp(44px,6vw,80px)}
+.rail h2{font-size:clamp(26px,2.4vw,32px);position:sticky;top:24px}
+.rail .sub{display:block;margin-top:10px;font:500 14.5px/1.4 "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.body{max-width:44rem}.body.wide{max-width:none}
+.body p{margin:0 0 18px}.body > p:first-child{font-size:20px;line-height:1.55}
+dl.parts{margin:26px 0 0;display:grid;gap:18px}
+dl.parts div{padding-left:18px;border-left:3px solid var(--line)}
+dl.parts dt{font:600 17px/1.3 "Space Grotesk",system-ui,sans-serif;margin-bottom:4px}
+dl.parts dd{margin:0;color:var(--text)}
+.spec{width:100%;border-collapse:collapse;font-size:17px;background:var(--paper);border:1px solid var(--line);
+border-radius:14px;overflow:hidden}
+.spec th{text-align:left;font-weight:600;font-size:15.5px;width:34%;padding:16px 20px;vertical-align:top;color:var(--mute)}
+.spec td{padding:16px 20px;font-size:16.5px;font-weight:500;font-variant-numeric:tabular-nums lining-nums}
+.spec tr+tr th,.spec tr+tr td{border-top:1px solid var(--line)}
+figure.fig{margin:30px 0 26px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px}
+.rangefig{width:100%;height:auto;display:block;font-family:"Space Grotesk",system-ui,sans-serif}
+.z-prem{fill:var(--prem);opacity:.16}.z-eq{fill:var(--eq);opacity:.2}.z-disc{fill:var(--disc);opacity:.18}
+.rl{stroke:var(--mute);stroke-width:1;stroke-dasharray:4 4}.zl{fill:var(--text);font-size:14px;font-weight:600}
+.rt{fill:var(--mute);font-size:12px}.px{fill:none;stroke:var(--text);stroke-width:2.2;stroke-linejoin:round}
+.sw{fill:var(--acc)}.atr{stroke:var(--teal);stroke-width:2}.inv{stroke:var(--prem);stroke-width:2;stroke-dasharray:6 4}
+.an{fill:var(--mute);font-size:12.5px}
+ol.tests{margin:22px 0 22px;padding:0;list-style:none;counter-reset:t;display:grid;gap:12px}
+ol.tests li{counter-increment:t;position:relative;padding:14px 18px 14px 62px;background:var(--paper);
+border:1px solid var(--line);border-radius:12px}
+ol.tests li::before{content:counter(t);position:absolute;left:18px;top:13px;width:30px;height:30px;border-radius:50%;
+display:grid;place-items:center;font:600 15px "Space Grotesk",system-ui,sans-serif;background:var(--ink);color:#fff}
+ol.tests strong{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600}
+.gate{font:500 16px/1.5 "Space Grotesk",system-ui,sans-serif;padding:16px 18px;border-radius:12px;
+background:light-dark(#e6f6f2,#0c3a36);border:1px solid light-dark(#a9dccf,#1d6b5f)}
+ul.explore{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ul.explore a{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:6px 32px;align-items:baseline;
+padding:22px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+ul.explore a:hover .xt{text-decoration:underline;text-decoration-color:var(--acc)}
+.xh{display:grid;gap:4px}.xt{font-size:21px;font-weight:600;line-height:1.25}.xd{color:var(--mute)}.xu{font-size:14px;color:var(--teal);font-weight:500;overflow-wrap:anywhere}
+.important{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;
+padding:22px 24px}
+.important ul{margin:12px 0 0;padding-left:20px}.important li{margin:0 0 10px}
+.important p{margin:0}
+.more{margin:24px 0 0;font:600 16.5px/1.45 "Space Grotesk",system-ui,sans-serif}
+footer{background:var(--ink);color:#9fbfcb;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;padding-block:28px}
+footer nav a{color:#cfe7ef}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}
+.rail h2{position:static}ul.explore a{grid-template-columns:minmax(0,1fr)}.spec th{width:40%}}
+@media(max-width:560px){body{font-size:17px}.spec th,.spec td{display:block;width:auto;padding:12px 16px}
+.spec td{padding-top:0}.spec tr+tr td{border-top:0}.lockup{height:34px}nav{gap:4px 18px;font-size:15px}}
+
+.phero{padding-block:clamp(26px,4.5vw,60px) clamp(34px,5vw,68px)}
+.phero h1{font-size:clamp(34px,3.8vw,52px);color:#fff;max-width:18em}
+.phero .lede{max-width:40em}
+.crumbs{margin:0 0 18px;font:500 14.5px/1.4 "Space Grotesk",system-ui,sans-serif;color:#9fbfcb}
+.crumbs a{color:#cfe7ef}
+.faq h3{font-size:20px;line-height:1.3;margin:30px 0 8px}.faq h3:first-child{margin-top:0}
+.faq p{margin:0}
+ul.links{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ul.links a{font:600 18px/1.35 "Space Grotesk",system-ui,sans-serif}
+ul.links span{display:block;color:var(--mute);margin-top:2px}
+</style>
+<script id="k1-consent">
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+(function(){
+var ID='G-PNGTEQX14C',C='k1_consent',W=window;
+function dom(){var h=location.hostname;return /(^|\.)khodakhah\.net$/.test(h)?'; domain=.khodakhah.net':'';}
+W.k1ConsentGet=function(){var m=document.cookie.match(new RegExp('(?:^|; )'+C+'=(yes|no)'));return m?m[1]:null;};
+W.k1Analytics=function(on){
+ document.cookie=C+'='+(on?'yes':'no')+'; max-age=15552000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+dom();
+ if(on){gtag('consent','update',{analytics_storage:'granted'});
+  if(!W.k1GaLoaded){W.k1GaLoaded=1;var s=document.createElement('script');s.async=true;
+   s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
+   gtag('js',new Date());gtag('config',ID);}}
+ else{gtag('consent','update',{analytics_storage:'denied'});
+  document.cookie.split(';').forEach(function(x){var n=x.split('=')[0].trim();
+   if(n.indexOf('_ga')===0){document.cookie=n+'=; max-age=0; path=/'+dom();document.cookie=n+'=; max-age=0; path=/';}});}
+};
+if(W.k1ConsentGet()==='yes')W.k1Analytics(true);
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+<div class="wrap bar"><a href="/" aria-label="Swing Intelligence, powered by K1: home"><svg class="lockup" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 319 64" role="img" aria-label="Swing Intelligence, powered by k1"><title>Swing Intelligence, powered by k1</title><rect width="64" height="64" rx="14" fill="#06222e"/><path d="M12 50H22" stroke="#129b86" stroke-width="4" stroke-linecap="round"/><path d="M29 50H35" stroke="#8a97a3" stroke-width="4" stroke-linecap="round"/><path d="M42 50H52" stroke="#d64550" stroke-width="4" stroke-linecap="round"/><path d="M13 38L23.5 19L32 31L45 14" fill="none" stroke="#e3f3f8" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="13.5" r="5.4" fill="#ff2e7e" stroke="#06222e" stroke-width="2.6"/><path d="M89.228515625 33.328125C94.24609375 33.328125 97.30859375 30.908203125 97.30859375 26.984375C97.30859375 23.921875 95.380859375 22.130859375 91.033203125 21.21484375L89.078125 20.791015625C86.576171875 20.244140625 85.564453125 19.546875 85.564453125 18.2890625C85.564453125 16.798828125 87.02734375 15.759765625 89.10546875 15.759765625C91.29296875 15.759765625 92.728515625 16.94921875 92.87890625 18.876953125H96.81640625C96.693359375 14.775390625 93.78125 12.30078125 89.091796875 12.30078125C84.45703125 12.30078125 81.353515625 14.7890625 81.353515625 18.494140625C81.353515625 21.40625 83.30859375 23.279296875 87.341796875 24.154296875L89.48828125 24.619140625C92.072265625 25.1796875 93.138671875 25.9453125 93.138671875 27.2578125C93.138671875 28.84375 91.59375 29.869140625 89.255859375 29.869140625C86.64453125 29.869140625 85.072265625 28.556640625 85.017578125 26.314453125H80.95703125C80.95703125 30.744140625 84.005859375 33.328125 89.228515625 33.328125Z M102.873046875 33.0H107.015625L108.7109375 27.2578125C109.06640625 26.041015625 109.39453125 24.755859375 109.72265625 23.470703125C110.05078125 24.755859375 110.37890625 26.041015625 110.720703125 27.2578125L112.40234375 33.0H116.572265625L121.015625 18.5625H116.736328125L115.423828125 23.607421875C115.0 25.31640625 114.6171875 27.134765625 114.220703125 28.92578125C113.796875 27.134765625 113.359375 25.302734375 112.908203125 23.607421875L111.541015625 18.5625H107.904296875L106.5234375 23.607421875C106.072265625 25.31640625 105.634765625 27.1484375 105.197265625 28.939453125C104.80078125 27.1484375 104.404296875 25.31640625 103.966796875 23.607421875L102.640625 18.5625H98.4296875Z M122.6015625 33.0H126.634765625V18.5625H122.6015625ZM124.611328125 16.744140625C125.9375 16.744140625 126.908203125 15.828125 126.908203125 14.59765625C126.908203125 13.3671875 125.9375 12.451171875 124.611328125 12.451171875C123.28515625 12.451171875 122.314453125 13.3671875 122.314453125 14.59765625C122.314453125 15.828125 123.28515625 16.744140625 124.611328125 16.744140625Z M133.51171875 24.974609375C133.51171875 22.732421875 134.673828125 21.734375 136.341796875 21.734375C138.0234375 21.734375 138.994140625 22.759765625 138.994140625 24.701171875V33.0H143.013671875V23.962890625C143.013671875 20.3125 141.03125 18.26171875 137.955078125 18.26171875C135.876953125 18.26171875 134.4140625 19.19140625 133.443359375 20.83203125V18.5625H129.478515625V33.0H133.51171875Z M152.693359375 38.90625C156.876953125 38.90625 159.748046875 37.01953125 159.748046875 32.439453125V18.5625H155.76953125V20.654296875H155.755859375C154.83984375 19.0546875 153.3359375 18.26171875 151.462890625 18.26171875C147.771484375 18.26171875 145.2421875 21.337890625 145.2421875 25.671875C145.2421875 29.978515625 147.716796875 33.013671875 151.490234375 33.013671875C153.376953125 33.013671875 154.89453125 32.248046875 155.755859375 30.552734375H155.76953125V32.767578125C155.76953125 34.845703125 154.662109375 35.939453125 152.693359375 35.939453125C151.189453125 35.939453125 150.123046875 35.32421875 149.8359375 34.23046875H145.953125C146.36328125 37.033203125 148.591796875 38.90625 152.693359375 38.90625ZM152.529296875 29.787109375C150.57421875 29.787109375 149.302734375 28.26953125 149.302734375 25.6171875C149.302734375 22.96484375 150.57421875 21.4609375 152.529296875 21.4609375C154.56640625 21.4609375 155.919921875 23.1015625 155.919921875 25.6171875C155.919921875 28.146484375 154.56640625 29.787109375 152.529296875 29.787109375Z M172.9140625 12.62890625H168.703125V33.0H172.9140625Z M179.88671875 24.974609375C179.88671875 22.732421875 181.048828125 21.734375 182.716796875 21.734375C184.3984375 21.734375 185.369140625 22.759765625 185.369140625 24.701171875V33.0H189.388671875V23.962890625C189.388671875 20.3125 187.40625 18.26171875 184.330078125 18.26171875C182.251953125 18.26171875 180.7890625 19.19140625 179.818359375 20.83203125V18.5625H175.853515625V33.0H179.88671875Z M200.544921875 18.5625H197.591796875V14.625H193.55859375V18.5625H191.0703125V21.720703125H193.55859375V29.171875C193.55859375 31.796875 195.021484375 33.0 198.193359375 33.0H200.544921875V29.841796875H199.0C197.90625 29.841796875 197.591796875 29.52734375 197.591796875 28.54296875V21.720703125H200.544921875Z M208.953125 33.328125C212.453125 33.328125 215.2421875 31.33203125 215.775390625 28.4609375H212.09765625C211.728515625 29.58203125 210.6484375 30.306640625 209.076171875 30.306640625C206.95703125 30.306640625 205.7265625 28.92578125 205.658203125 26.79296875H215.92578125V25.712890625C215.92578125 21.310546875 213.068359375 18.234375 208.81640625 18.234375C204.673828125 18.234375 201.734375 21.392578125 201.734375 25.794921875C201.734375 30.18359375 204.578125 33.328125 208.953125 33.328125ZM205.685546875 24.22265625C205.904296875 22.41796875 207.09375 21.296875 208.8984375 21.296875C210.716796875 21.296875 211.919921875 22.41796875 212.125 24.22265625Z M222.119140625 12.62890625H218.0859375V33.0H222.119140625Z M228.99609375 12.62890625H224.962890625V33.0H228.99609375Z M231.83984375 33.0H235.873046875V18.5625H231.83984375ZM233.849609375 16.744140625C235.17578125 16.744140625 236.146484375 15.828125 236.146484375 14.59765625C236.146484375 13.3671875 235.17578125 12.451171875 233.849609375 12.451171875C232.5234375 12.451171875 231.552734375 13.3671875 231.552734375 14.59765625C231.552734375 15.828125 232.5234375 16.744140625 233.849609375 16.744140625Z M245.5390625 38.90625C249.72265625 38.90625 252.59375 37.01953125 252.59375 32.439453125V18.5625H248.615234375V20.654296875H248.6015625C247.685546875 19.0546875 246.181640625 18.26171875 244.30859375 18.26171875C240.6171875 18.26171875 238.087890625 21.337890625 238.087890625 25.671875C238.087890625 29.978515625 240.5625 33.013671875 244.3359375 33.013671875C246.22265625 33.013671875 247.740234375 32.248046875 248.6015625 30.552734375H248.615234375V32.767578125C248.615234375 34.845703125 247.5078125 35.939453125 245.5390625 35.939453125C244.03515625 35.939453125 242.96875 35.32421875 242.681640625 34.23046875H238.798828125C239.208984375 37.033203125 241.4375 38.90625 245.5390625 38.90625ZM245.375 29.787109375C243.419921875 29.787109375 242.1484375 28.26953125 242.1484375 25.6171875C242.1484375 22.96484375 243.419921875 21.4609375 245.375 21.4609375C247.412109375 21.4609375 248.765625 23.1015625 248.765625 25.6171875C248.765625 28.146484375 247.412109375 29.787109375 245.375 29.787109375Z M262.041015625 33.328125C265.541015625 33.328125 268.330078125 31.33203125 268.86328125 28.4609375H265.185546875C264.81640625 29.58203125 263.736328125 30.306640625 262.1640625 30.306640625C260.044921875 30.306640625 258.814453125 28.92578125 258.74609375 26.79296875H269.013671875V25.712890625C269.013671875 21.310546875 266.15625 18.234375 261.904296875 18.234375C257.76171875 18.234375 254.822265625 21.392578125 254.822265625 25.794921875C254.822265625 30.18359375 257.666015625 33.328125 262.041015625 33.328125ZM258.7734375 24.22265625C258.9921875 22.41796875 260.181640625 21.296875 261.986328125 21.296875C263.8046875 21.296875 265.0078125 22.41796875 265.212890625 24.22265625Z M275.20703125 24.974609375C275.20703125 22.732421875 276.369140625 21.734375 278.037109375 21.734375C279.71875 21.734375 280.689453125 22.759765625 280.689453125 24.701171875V33.0H284.708984375V23.962890625C284.708984375 20.3125 282.7265625 18.26171875 279.650390625 18.26171875C277.572265625 18.26171875 276.109375 19.19140625 275.138671875 20.83203125V18.5625H271.173828125V33.0H275.20703125Z M294.18359375 33.328125C298.025390625 33.328125 300.787109375 30.908203125 300.96484375 27.572265625H297.041015625C296.78125 29.08984375 295.865234375 30.07421875 294.23828125 30.07421875C292.21484375 30.07421875 290.998046875 28.419921875 290.998046875 25.794921875C290.998046875 23.15625 292.201171875 21.48828125 294.23828125 21.48828125C295.8515625 21.48828125 296.86328125 22.486328125 297.068359375 23.962890625H300.96484375C300.705078125 20.599609375 297.984375 18.234375 294.18359375 18.234375C289.849609375 18.234375 286.9375 21.32421875 286.9375 25.794921875C286.9375 30.265625 289.8359375 33.328125 294.18359375 33.328125Z M309.701171875 33.328125C313.201171875 33.328125 315.990234375 31.33203125 316.5234375 28.4609375H312.845703125C312.4765625 29.58203125 311.396484375 30.306640625 309.82421875 30.306640625C307.705078125 30.306640625 306.474609375 28.92578125 306.40625 26.79296875H316.673828125V25.712890625C316.673828125 21.310546875 313.81640625 18.234375 309.564453125 18.234375C305.421875 18.234375 302.482421875 21.392578125 302.482421875 25.794921875C302.482421875 30.18359375 305.326171875 33.328125 309.701171875 33.328125ZM306.43359375 24.22265625C306.65234375 22.41796875 307.841796875 21.296875 309.646484375 21.296875C311.46484375 21.296875 312.66796875 22.41796875 312.873046875 24.22265625Z" fill="#e3f3f8"/><path d="M80.76904296875 51.0H82.137939453125V48.416015625H83.604248046875C85.367919921875 48.416015625 86.31640625 47.354736328125 86.31640625 45.888427734375C86.31640625 44.432373046875 85.38330078125 43.36083984375 83.624755859375 43.36083984375H80.76904296875ZM82.137939453125 47.2880859375V44.50927734375H83.41455078125C84.46044921875 44.50927734375 84.916748046875 45.0732421875 84.916748046875 45.888427734375C84.916748046875 46.70361328125 84.46044921875 47.2880859375 83.4248046875 47.2880859375Z M92.282744140625 51.1025390625C94.282255859375 51.1025390625 95.784453125 49.651611328125 95.784453125 47.185546875C95.784453125 44.71435546875 94.282255859375 43.25830078125 92.282744140625 43.25830078125C90.27810546875 43.25830078125 88.77078125 44.71435546875 88.77078125 47.185546875C88.77078125 49.646484375 90.27810546875 51.1025390625 92.282744140625 51.1025390625ZM92.282744140625 49.877197265625C91.031767578125 49.877197265625 90.1448046875 48.923583984375 90.1448046875 47.185546875C90.1448046875 45.437255859375 91.031767578125 44.483642578125 92.282744140625 44.483642578125C93.523466796875 44.483642578125 94.405302734375 45.43212890625 94.405302734375 47.185546875C94.405302734375 48.9287109375 93.523466796875 49.877197265625 92.282744140625 49.877197265625Z M99.93072265625 51.0H101.4995703125L102.612119140625 46.780517578125C102.76080078125 46.21142578125 102.858212890625 45.61669921875 102.960751953125 44.986083984375C103.073544921875 45.642333984375 103.1812109375 46.247314453125 103.319638671875 46.780517578125L104.4321875 51.0H106.00103515625L108.067197265625 43.36083984375H106.590634765625L105.6011328125 47.426513671875C105.442197265625 48.113525390625 105.30376953125 48.892822265625 105.175595703125 49.641357421875C105.03716796875 48.892822265625 104.89361328125 48.113525390625 104.724423828125 47.426513671875L103.69390625 43.36083984375H102.242978515625L101.207333984375 47.426513671875C101.033017578125 48.11865234375 100.89458984375 48.908203125 100.756162109375 49.6669921875C100.62798828125 48.908203125 100.4946875 48.11865234375 100.335751953125 47.426513671875L99.341123046875 43.36083984375H97.8696875Z M110.562587890625 51.0H115.545986328125V49.846435546875H111.931484375V47.713623046875H115.258876953125V46.575439453125H111.931484375V44.514404296875H115.525478515625V43.36083984375H110.562587890625Z M118.390009765625 51.0H119.75890625V48.195556640625H121.18419921875L122.686396484375 51.0H124.21935546875L122.563349609375 47.96484375C123.465693359375 47.60595703125 123.937373046875 46.842041015625 123.937373046875 45.806396484375C123.937373046875 44.350341796875 123.004267578125 43.36083984375 121.24572265625 43.36083984375H118.390009765625ZM119.75890625 47.0625V44.50927734375H121.035517578125C122.0762890625 44.50927734375 122.53771484375 44.9912109375 122.53771484375 45.806396484375C122.53771484375 46.616455078125 122.0762890625 47.0625 121.045771484375 47.0625Z M126.709619140625 51.0H131.693017578125V49.846435546875H128.078515625V47.713623046875H131.405908203125V46.575439453125H128.078515625V44.514404296875H131.672509765625V43.36083984375H126.709619140625Z M137.121025390625 51.0C139.448662109375 51.0 140.81755859375 49.559326171875 140.81755859375 47.170166015625C140.81755859375 44.79638671875 139.448662109375 43.36083984375 137.172294921875 43.36083984375H134.537041015625V51.0ZM135.9059375 49.815673828125V44.545166015625H137.090263671875C138.653984375 44.545166015625 139.469169921875 45.421875 139.469169921875 47.170166015625C139.469169921875 48.933837890625 138.653984375 49.815673828125 137.054375 49.815673828125Z M147.7053125 51.0H150.786611328125C152.53490234375 51.0 153.391103515625 50.10791015625 153.391103515625 48.91845703125C153.391103515625 47.764892578125 152.570791015625 47.088134765625 151.760732421875 47.047119140625V46.97021484375C152.504140625 46.7958984375 153.093740234375 46.27294921875 153.093740234375 45.344970703125C153.093740234375 44.2119140625 152.2785546875 43.36083984375 150.62767578125 43.36083984375H147.7053125ZM149.074208984375 49.856689453125V47.60595703125H150.617421875C151.46849609375 47.60595703125 152.00169921875 48.134033203125 152.00169921875 48.81591796875C152.00169921875 49.4208984375 151.5812890625 49.856689453125 150.571279296875 49.856689453125ZM149.074208984375 46.616455078125V44.4990234375H150.48412109375C151.30443359375 44.4990234375 151.72484375 44.9296875 151.72484375 45.519287109375C151.72484375 46.196044921875 151.176259765625 46.616455078125 150.453359375 46.616455078125Z M158.403828125 51.0H159.772724609375V48.041748046875L162.561787109375 43.36083984375H160.972431640625L159.634296875 45.7705078125C159.434345703125 46.134521484375 159.26515625 46.462646484375 159.095966796875 46.8984375C158.92677734375 46.472900390625 158.757587890625 46.144775390625 158.5473828125 45.7705078125L157.18361328125 43.36083984375H155.58400390625L158.403828125 48.041748046875Z" fill="#9fbfcb"/><path d="M169.172685546875 51.0H170.54158203125V48.708251953125L171.582353515625 47.5751953125L173.899736328125 51.0H175.5147265625L172.53083984375 46.667724609375L175.46345703125 43.36083984375H173.76130859375L171.756669921875 45.6474609375C171.254228515625 46.23193359375 170.8799609375 46.7138671875 170.52107421875 47.262451171875L170.54158203125 45.626953125V43.36083984375H169.172685546875Z M180.93248046875 43.36083984375H179.41490234375L177.738388671875 44.560546875V45.86279296875L179.522568359375 44.5810546875H179.573837890625V51.0H180.93248046875Z" fill="#ff2e7e"/></svg></a>
+<nav aria-label="Site"><a href="https://khodakhah.net/">Home</a><a href="https://markets.khodakhah.net/">Daily notes</a><a href="https://markets.khodakhah.net/forecasts.html">Forecasts</a><a href="https://markets.khodakhah.net/research/">Research</a><a href="https://markets.khodakhah.net/swing-intelligence-indicator.html">Indicator</a><a href="https://markets.khodakhah.net/swing-intelligence-strategy.html">Strategy</a><a href="/k1.html">K1</a><a href="/about.html">About</a></nav></div>
+<div class="wrap phero">
+<p class="crumbs"><a href="/">Home</a> / K1</p>
+<h1>K1, the research engine behind Swing Intelligence</h1>
+<p class="lede">K1 follows 29 markets every day, records how every signal behaved, and tests each new idea against years of market history before it is allowed to change anything.</p>
+</div>
+<div class="notice"><div class="wrap"><p>Research and education only. We do not give buy or sell signals, we do not
+manage anyone's money, and we may hold positions in some markets for our own account. <a href="#important">Read the
+full statement</a>.</p></div></div>
+</header>
+<main id="main">
+<section class="sec" id="what" aria-labelledby="what-h"><div class="wrap grid">
+<div class="rail"><h2 id="what-h">What K1 is</h2><span class="sub">In one paragraph</span></div>
+<div class="body"><p>K1 is the system behind Swing Intelligence. It gathers
+the data, runs the rules, keeps the records, does the testing and writes the daily analysis. It is written in Python
+and runs every day on its own server.</p>
+<p>K1 is an automated research engine: it uses software and AI models to collect the data and draft the notes, under
+fixed rules that Keyvan Khodakhah designed. It is not a fund or an advice service, and it does not manage anyone
+else's money.</p></div></div></section>
+<section class="sec" id="does" aria-labelledby="does-h"><div class="wrap grid">
+<div class="rail"><h2 id="does-h">What K1 does</h2><span class="sub">Every day</span></div>
+<div class="body"><p>Seven jobs, repeated every day across 29 markets.</p><dl class="parts">
+<div><dt>Data</dt><dd>Prices from exchanges, brokers and TradingView, and economic statistics from official sources,
+checked for gaps and late candles before anything uses them.</dd></div>
+<div><dt>Engine</dt><dd>A Python implementation of the Swing Intelligence strategy, matched trade for trade against
+TradingView, with commission, slippage and price ticks modelled.</dd></div>
+<div><dt>Observation</dt><dd>29 markets followed on paper every day. Each closed candle is logged with
+its events (rejections, engulfing candles, sweeps of prior highs and lows, momentum and volume conditions) and with
+what followed over the next 3, 6 and 12 candles.</dd></div>
+<div><dt>Trade memory</dt><dd>Every trade is stored with its maximum adverse and favourable excursion in units of
+risk, the time it was held, and the market's state at entry: trend side, slope and volatility band.</dd></div>
+<div><dt>Scorecard</dt><dd>Recent results are compared with a bootstrap band built from history, so drift shows early.
+A weak spot is reported only when it is statistically separate from the market's average in both halves of the
+data.</dd></div>
+<div><dt>Strategy Lab</dt><dd>One pre-registered test a day from a queue of methods and new ideas. Results are recorded
+whether the idea passes or fails.</dd></div>
+<div><dt>Publication</dt><dd>Morning notes before the London open, afternoon updates and weekly reviews, each with
+its sources listed.</dd></div>
+</dl></div></div></section>
+<section class="sec" id="method" aria-labelledby="method-h"><div class="wrap grid">
+<div class="rail"><h2 id="method-h">How an idea is tested</h2><span class="sub">The seven tests</span></div>
+<div class="body"><p>No idea reaches Swing Intelligence on the
+strength of a good-looking backtest. The plan is written and published before the test runs, and a candidate has to
+beat the current rules on all seven tests.</p>
+<ol class="tests"><li><strong>Design period.</strong> Better return per unit of drawdown than the current rules on the first 70% of the history, with at least 20 trades affected.</li><li><strong>Holdout.</strong> The same result on the last 30%: data that was never used to choose anything.</li><li><strong>Walk-forward.</strong> Better in at least four of six consecutive windows, so the edge is not one good period.</li><li><strong>Double costs.</strong> Still better, and still profitable, with commission and slippage doubled.</li><li><strong>Parameter neighbours.</strong> At least 75% of the nearby settings still beat the current rules, so the result is not one lucky setting.</li><li><strong>Monte Carlo.</strong> The order of trades reshuffled 2,000 times; the 95th-percentile drawdown must stay within set limits.</li><li><strong>Not luck.</strong> A bootstrap of the average result per trade: no more than 5% of 2,000 resamples may fall at or below zero.</li></ol>
+<p>Beside every result, K1 reports how much capital was actually in use and the return on that capital. Ideas that
+fail go back to research, and the failure is recorded as carefully as a success.</p>
+<p class="gate">An idea that passes all seven tests still changes nothing until Keyvan Khodakhah has seen the full
+results and approved it.</p></div></div></section>
+<section class="sec" id="numbers" aria-labelledby="numbers-h"><div class="wrap grid">
+<div class="rail"><h2 id="numbers-h">K1 in numbers</h2><span class="sub">Counted when this page was built</span></div>
+<div class="body wide"><table class="spec"><tbody><tr><th scope="row">Development</th><td>More than 3,000 hours of research, engineering and testing to build K1, Swing Intelligence and ITBF. The research continues every day</td></tr><tr><th scope="row">K1 research engine</th><td>69,000+ lines of Python in 340+ modules</td></tr><tr><th scope="row">Automated checks</th><td>610+ tests that every change must pass before it is accepted</td></tr><tr><th scope="row">ITBF model</th><td>4,975 lines of Pine Script v6</td></tr><tr><th scope="row">Markets followed daily</th><td>29: crypto, gold and silver, US index and sector funds, leading US stocks</td></tr><tr><th scope="row">Research record</th><td>155 recorded findings; every test planned in writing before it runs</td></tr><tr><th scope="row">Standard for a new idea</th><td>Seven tests, including holdout data, walk-forward windows and 2,000-run Monte Carlo and bootstrap checks</td></tr><tr><th scope="row">Publication</th><td>Morning notes, afternoon updates and weekly reviews, each with its sources</td></tr></tbody></table></div></div></section>
+<section class="sec" id="read" aria-labelledby="read-h"><div class="wrap grid">
+<div class="rail"><h2 id="read-h">Read K1's work</h2><span class="sub">Free</span></div>
+<div class="body"><ul class="links"><li><a href="https://markets.khodakhah.net/">Daily market notes</a><span>Morning notes before the London open, afternoon updates and weekly reviews across crypto, gold and silver, and US markets.</span></li><li><a href="https://markets.khodakhah.net/forecasts.html">Forecasts</a><span>Scenario outlooks by market, each backed by its own research.</span></li><li><a href="https://markets.khodakhah.net/research/">Research</a><span>Longer studies, with every source listed.</span></li><li><a href="swing-intelligence.html">The Swing Intelligence indicator</a><span>What the indicator draws, how its rules work and how to add it.</span></li></ul></div></div></section>
+<section class="sec" id="questions" aria-labelledby="questions-h"><div class="wrap grid">
+<div class="rail"><h2 id="questions-h">Questions</h2><span class="sub">Short answers</span></div>
+<div class="body"><div class="faq"><h3>What is K1?</h3><p>K1 is the research and analysis engine behind Swing Intelligence, built by Keyvan Khodakhah. It gathers the data, runs the rules, keeps the records, does the testing and writes the daily analysis.</p><h3>Is K1 a fund or a signal service?</h3><p>No. K1 is not a fund or an advice service, it does not manage anyone else's money, and we do not give buy or sell signals.</p><h3>How does K1 decide that an idea is good?</h3><p>The plan is written before the test runs. A candidate then has to beat the current rules on seven tests: the design period, holdout data it never saw, walk-forward windows, doubled costs, neighbouring settings, a Monte Carlo reshuffle and a bootstrap check that the result is not luck. An idea that passes still changes nothing until Keyvan Khodakhah has seen the full results and approved it.</p><h3>Does K1 use AI?</h3><p>Yes. K1 is an automated research engine: it uses software and AI models to collect the data and draft the notes, under fixed rules that Keyvan Khodakhah designed. Every figure comes from a named source listed under each analysis.</p><h3>Which markets does K1 follow?</h3><p>29 markets every day: crypto, gold and silver, US index and sector funds, and leading US stocks.</p><h3>Where can I read K1&#x27;s work?</h3><p>On <a href="https://markets.khodakhah.net/">markets.khodakhah.net</a>: morning notes before the London open, afternoon updates, weekly reviews, forecasts and research reports, each with its sources.</p></div></div></div></section>
+<section class="sec" id="important" aria-labelledby="important-h"><div class="wrap grid">
+<div class="rail"><h2 id="important-h">Important</h2></div>
+<div class="body"><div class="important">
+<p>Swing Intelligence and K1 are research and education. Nothing on this site or on markets.khodakhah.net is
+financial advice or a recommendation to buy or sell any investment.</p>
+<ul>
+<li>We do not give buy or sell signals or trade recommendations, and we do not run a signal service. What Swing
+Intelligence draws on a chart is an aid for your own analysis; every decision stays yours.</li>
+<li>We do not manage, hold or invest anyone else's money.</li>
+<li>We may hold positions in some of the markets we write about, for our own account.</li>
+<li>Markets can fall as well as rise, and you can lose money. Backtests and past results describe the past and do
+not promise future results.</li>
+</ul></div></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Keyvan Khodakhah. Swing Intelligence, powered by K1.</span>
+<nav aria-label="Elsewhere"><a href="https://www.tradingview.com/u/keyvankho/" rel="me">TradingView</a><a href="https://www.youtube.com/@KeyvanKho" rel="me">YouTube</a><a href="https://www.linkedin.com/in/keyvan-khodakhah-2917a533" rel="me">LinkedIn</a><a href="https://x.com/kkhodakhah" rel="me">X</a><a href="https://www.instagram.com/keyvan_khodakhah/" rel="me">Instagram</a><a href="#cookies" data-k1c-open>Cookie settings</a></nav></div></footer>
+<div id="k1c" class="k1c" role="region" aria-label="Analytics choice" hidden>
+<p>May we use Google Analytics to count visits and see which pages are read? It sets cookies only if you allow it.
+No ads, and no selling of data. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a> Page views are also counted without cookies by GoatCounter, which keeps no personal data.</p>
+<div class="k1c-b"><button type="button" data-k1c="yes">Allow</button><button type="button" data-k1c="no">No thanks</button></div>
+</div>
+<style>
+.k1c{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:620px;margin:0 auto;padding:16px 18px;
+background:#ffffff;color:#14202b;border:1px solid #c9d2da;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);
+font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.k1c[hidden]{display:none}.k1c p{margin:0 0 12px}.k1c a{color:#14202b}
+.k1c-b{display:flex;gap:10px;flex-wrap:wrap}
+.k1c button{font:inherit;font-weight:600;padding:8px 18px;border-radius:6px;border:1px solid #14202b;background:#14202b;
+color:#fff;cursor:pointer;min-height:40px}
+.k1c button:focus-visible{outline:3px solid #2370cd;outline-offset:2px}
+</style>
+<script id="k1-consent-ui">
+(function(){var b=document.getElementById('k1c');if(!b||!window.k1Analytics)return;
+if(!window.k1ConsentGet())b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-k1c');if(!v)return;
+ window.k1Analytics(v==='yes');b.hidden=true;});
+document.querySelectorAll('[data-k1c-open]').forEach(function(a){a.addEventListener('click',function(e){
+ e.preventDefault();b.hidden=false;b.querySelector('button').focus();});});
+})();
+</script>
+<script id="k1-skip">(function(){try{if(location.hash==='#toggle-goatcounter'&&localStorage.getItem('skipgc')!=='t'&&window.k1Analytics)window.k1Analytics(false);}catch(e){}})();</script><script data-goatcounter="https://swingintelligence.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body>
+</html>
