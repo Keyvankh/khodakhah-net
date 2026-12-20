@@ -1,0 +1,22 @@
+{
+"note": "Figures shown on the home page, one entry a day (counted from K1)",
+"history": [
+{
+"lines": 77000,
+"modules": 380,
+"tests": 760,
+"findings": 186,
+"hours_n": 3000,
+"date": "2026-12-07"
+},
+{
+"date": "2026-12-20",
+"at": "2026-12-20T12:30Z",
+"lines": 89000,
+"modules": 410,
+"tests": 940,
+"findings": 331,
+"hours_n": 3200
+}
+]
+}

@@ -49,6 +49,17 @@ padding-block:clamp(36px,6vw,84px) clamp(44px,6vw,88px)}
 .lede{font-size:clamp(19px,1.6vw,22px);line-height:1.55;color:#d7ecf3;margin:22px 0 0;max-width:34em}
 .hours{margin:22px 0 0;font:500 16px/1.4 "Space Grotesk",system-ui,sans-serif;color:#9fbfcb}
 .hours b{color:#fff;font-weight:600}
+.livenote{margin:10px 0 0;font:500 13.5px/1.4 "Space Grotesk",system-ui,sans-serif;color:#86aab7}
+.livetag{display:inline-flex;align-items:center;gap:7px;margin-right:6px;font:700 11.5px/1 "Space Grotesk",system-ui,sans-serif;
+letter-spacing:.09em;text-transform:uppercase;color:light-dark(#08775c,#19d3a2);vertical-align:1px}
+header .livetag{color:#19d3a2}
+.livetag i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:livepulse 2s ease-out infinite}
+@keyframes livepulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 60%,transparent)}
+70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media(prefers-reduced-motion:reduce){.livetag i{animation:none}}
+.kfig{font-variant-numeric:tabular-nums}
+.delta{margin:14px 2px 0;font:500 15px/1.5 "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.delta b{color:var(--text);font-weight:600}.delta .up{color:light-dark(#08775c,#19d3a2);font-weight:600}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;font-size:15.5px;text-decoration:none}
 .btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#e3206c}

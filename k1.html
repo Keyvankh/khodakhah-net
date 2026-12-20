@@ -49,6 +49,17 @@ padding-block:clamp(36px,6vw,84px) clamp(44px,6vw,88px)}
 .lede{font-size:clamp(19px,1.6vw,22px);line-height:1.55;color:#d7ecf3;margin:22px 0 0;max-width:34em}
 .hours{margin:22px 0 0;font:500 16px/1.4 "Space Grotesk",system-ui,sans-serif;color:#9fbfcb}
 .hours b{color:#fff;font-weight:600}
+.livenote{margin:10px 0 0;font:500 13.5px/1.4 "Space Grotesk",system-ui,sans-serif;color:#86aab7}
+.livetag{display:inline-flex;align-items:center;gap:7px;margin-right:6px;font:700 11.5px/1 "Space Grotesk",system-ui,sans-serif;
+letter-spacing:.09em;text-transform:uppercase;color:light-dark(#08775c,#19d3a2);vertical-align:1px}
+header .livetag{color:#19d3a2}
+.livetag i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:livepulse 2s ease-out infinite}
+@keyframes livepulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 60%,transparent)}
+70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media(prefers-reduced-motion:reduce){.livetag i{animation:none}}
+.kfig{font-variant-numeric:tabular-nums}
+.delta{margin:14px 2px 0;font:500 15px/1.5 "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.delta b{color:var(--text);font-weight:600}.delta .up{color:light-dark(#08775c,#19d3a2);font-weight:600}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:600;font-size:15.5px;text-decoration:none}
 .btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#e3206c}
@@ -359,7 +370,7 @@ fail go back to research, and the failure is recorded as carefully as a success.
 results and approved it.</p></div></div></section>
 <section class="sec" id="numbers" aria-labelledby="numbers-h"><div class="wrap grid">
 <div class="rail"><h2 id="numbers-h">K1 in numbers</h2><span class="sub">Counted when this page was built</span></div>
-<div class="body wide"><table class="spec"><tbody><tr><th scope="row">Development</th><td>More than 3,200 hours of research, engineering and testing to build K1, Swing Intelligence and ITBF. The research continues every day</td></tr><tr><th scope="row">K1 research engine</th><td>89,000+ lines of Python in 410+ modules</td></tr><tr><th scope="row">Automated checks</th><td>940+ tests that every change must pass before it is accepted</td></tr><tr><th scope="row">ITBF model</th><td>4,975 lines of Pine Script v6</td></tr><tr><th scope="row">Markets followed daily</th><td>29: crypto, gold and silver, US index and sector funds, leading US stocks</td></tr><tr><th scope="row">Research record</th><td>331 recorded findings; every test planned in writing before it runs</td></tr><tr><th scope="row">Standard for a new idea</th><td>Seven tests, including holdout data, walk-forward windows and 2,000-run Monte Carlo and bootstrap checks</td></tr><tr><th scope="row">Publication</th><td>Morning notes, afternoon updates and weekly reviews, each with its sources</td></tr></tbody></table></div></div></section>
+<div class="body wide"><table class="spec"><tbody><tr><th scope="row">Development</th><td>More than <span class="kfig" data-n="3200">3,200</span> hours of research, engineering and testing to build K1, Swing Intelligence and ITBF. The research continues every day</td></tr><tr><th scope="row">K1 research engine</th><td><span class="kfig" data-n="89000">89,000</span>+ lines of Python in <span class="kfig" data-n="410">410</span>+ modules</td></tr><tr><th scope="row">Automated checks</th><td><span class="kfig" data-n="940">940</span>+ tests that every change must pass before it is accepted</td></tr><tr><th scope="row">ITBF model</th><td>4,975 lines of Pine Script v6</td></tr><tr><th scope="row">Markets followed daily</th><td>29: crypto, gold and silver, US index and sector funds, leading US stocks</td></tr><tr><th scope="row">Research record</th><td><span class="kfig" data-n="331">331</span> recorded findings; every test planned in writing before it runs</td></tr><tr><th scope="row">Standard for a new idea</th><td>Seven tests, including holdout data, walk-forward windows and 2,000-run Monte Carlo and bootstrap checks</td></tr><tr><th scope="row">Publication</th><td>Morning notes, afternoon updates and weekly reviews, each with its sources</td></tr></tbody></table></div></div></section>
 <section class="sec" id="read" aria-labelledby="read-h"><div class="wrap grid">
 <div class="rail"><h2 id="read-h">Read K1's work</h2><span class="sub">Free</span></div>
 <div class="body"><ul class="links"><li><a href="https://markets.khodakhah.net/">Daily market notes</a><span>Morning notes before the London open, afternoon updates and weekly reviews across crypto, gold and silver, and US markets.</span></li><li><a href="https://markets.khodakhah.net/forecasts.html">Forecasts</a><span>Scenario outlooks by market, each backed by its own research.</span></li><li><a href="https://markets.khodakhah.net/research/">Research</a><span>Longer studies, with every source listed.</span></li><li><a href="swing-intelligence.html">The Swing Intelligence indicator</a><span>What the indicator draws, how its rules work and how to add it.</span></li></ul></div></div></section>
